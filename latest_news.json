@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-17 23:06",
-    "summary": "晚安，為您帶來今日晚間重點快報。\n\n【政治焦點】\n\n法務部長與司法院秘書長因審判權責當眾槓上，火藥味十足。總統賴清德至國防大學演講時發現學員竊笑，當場點名校長嚴厲訓斥。民眾黨立委黃國昌宣布將提案把二零二八總統提名門票捐給社會，引發政壇關注，而沈伯洋則批評民眾黨濫權索資形同白色恐怖。另外，國民黨內鬨持續，傅崐萁強勢回擊鄭麗文的批評。陸委會更點名吳克群與明道將遭開罰，痛批其行為形同加入共青團。\n\n【社會民生】\n\n台北市鬧區驚傳十歲男童與家人吵架後墜樓，送醫搶救後仍不幸宣告不治。氣象局提醒，明起北台灣高溫約二十六度，冷氣團將於周六入夜南下，下周一晚間低溫恐探十一度，請民眾注意保暖。此外，周六適逢冬至，命理專家也公開相關禁忌與習俗供民眾參考。",
+    "updated_at": "2026-12-18 10:20",
+    "summary": "早安，為您帶來今日上午重點快報\n\n【財經動態】\n台股今日氣勢如虹重返三萬九千點大關，台積電飆上二千一百六十元，聯發科與日月光漲幅也突破百分之四。另外，台中普發五萬話題持續延燒，遷戶籍是否來得及引發民眾熱議。\n\n【政治焦點】\n美國務院官員針對川習會談台灣議題指出中方引述不準確。政壇方面，陳亭妃延攬陳水扁之子陳致中入小內閣引發關注；國民黨選後檢討聲浪不斷，鄭麗文強調吃裡扒外者將一律黨紀處分。\n\n【社會民生】\n氣象專家吳德榮提醒，明晚鋒面將挾帶首波冷氣團南下，冬至清晨低溫恐下探八度。此外，涉入共諜案的馬德經重開羈押庭後，橋頭地院今晚已裁定收押禁見。",
     "news": [
         {
-            "title": "馬德案誰審？法務部長嗆司法院秘書長「不要插嘴」 反挨批「你說謊」",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAxVGVXU1pvdHdlc3hTZkNVVndkTkoyQTRuVmN6UVR1SlhfNUJ2TFVkWHFnSVVyU0VVVVcyblhsNkdFMUc0UXFzbkZiTEhKc0Rp0gFWQVVfeXFMTnBmd1dqcEtsTjFHLWVZNFIwNWtibkJwM1dWSlFkUEY5QnJxSkY2WldFeVRzS0ZFZ0hSTGpvUkdWYVBnYnBvQW1JOVlaNmRrb09tZ19ScWc?oc=5"
+            "title": "台股重返3萬9！台積電衝上2160元 聯發科、日月光飆漲4%",
+            "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxNWlpqb3IxZWZyVmp1NkFpek9CMTNGWXhrQzlKUm1JVEZDYlFUZGdBVDN4SFdTR2xtbjJTSWtTR0pHckkyMG51VUthejRkOTgwa2YyMzBRVVFaTjZHWS1OemNHZXVWZWRKU3ZmNnBPSnZUd2QxdGpuOTJTc0djekpIZzdhM29icW1GMFpfZWhYNWpBMV9yMHdnNzVNSVB6M1k1U2FoUDZTamtqYkw5UWxQcEpxaHZSZlFiMlU4eXNPZ1lnUjRhNmNJY0NqNWhZNFdkcnVmdGVRYU1KLWpJQXBEUW5pSmVQUUpkZzlycThwRmhBQWZkSUNmUUphZ3JlUmM5TzNlcjlMWm1JaTRBa3hxbi05X3g3VDZHbll0T29vQndIYmtrMy0yZUpBeDQtQnItd2xvbWxOWkdvZVJqakpvejlKdURuRl9OZURxTA?oc=5"
         },
         {
-            "title": "明天天氣北台灣高溫約26℃ 冷氣團周六入夜南下 下周一晚間低溫探11℃",
-            "link": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNVVhsMDJnUmZBRjNid2NpMGdKV2pIVFhyM1Y1M1E5OTUyNW5XUjBTLTRBY0tWT2w5c1FiWHd1VURnd3ZHNlZvOS16anJ6Vk9jUVQ4djgzT0o0RW1yX0JPZXpLcVl4SjdNY2JVMlVQSGVDTmdMdDBRZHpqcW5mZW1NYVJRMTdIdUtHanczUUtIOFhyR2dYZk9zZ0pJRDB0SVNpTFkzOEZGdWE1MFplbDgxRGg4SGxSblNjbzZydzZfQTQ5WXAtWjhBN2tDaEJFTHduQy1ZdmV2X1NGQnhZbHZaQlFVYzVMaTdRRFZuTG9KRW9yb2s5WFJSbzNoSnotM0RuVmx6YzAwU1hKRmpoUEtnRmZWQ1NvMUpNTFJSMlJBTE92ZWY3ZXFRVmpuRDVSRjQ1bDBERTgtTTZlSzMzUWhVRjJiNzRDMWhwRmhvWTNZTS1uWVN4TTZhenhwZUdiMmRNSVpadi04NzBWLUdMTWRiN2hHek9LNDZITjg0aWQwNlFaSGVhMS1PSVVTNmhsQVBrWlZpbnlQcWthRFlqclZoX0wtVnVPQ2hZMW56c3Mxb09BcmVMLU80?oc=5"
+            "title": "今晨大雨濃霧 吳德榮：明晚鋒面挾首波冷氣團 凍到冬至晨下探8度低溫",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13Yi0xYVoxQ3pLT19lY0o0RDZVTDJKMVFfUld4bmZLa2dZUFlDWVAxQ0xmOHdHZGp6TTVuLXZ2Smd3VEU5UW12T2I1cXk3ZlJH?oc=5"
         },
         {
-            "title": "最新／北市鬧區驚傳「10歲男童和家人吵架後墜樓」 送醫搶救仍宣告不治",
-            "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQdGV3cU5oZkZTcjFvQWg2bUN0bE9NY1pCczV1X2FRX0I0RE1SMWlRcm5JSzEwQzRpTGpZNUFxYUtPbTFDSnFXS0U1MUdUVW9nTzhhREptS2RnUHBaRmRoWF9CeVhOaFlTTHdvSGdoZ0ZQT3JCQWJKVy0yZ0d2eFhJYm1UczhkcUh3V2dkR3NWa1BBamFHRUhQUHVTSWJhMVU3Q2xUMFU1V1ZGVWcxcUwwRzZ2SEsxWkFyRlN4dWdvdHQ1eXVRNk9yY3VuUE5IY0dfa2o4LU1lZ2hybUxTWnd5cHE4R3lVdXF3NXd5aEcyOG9DQVhKamhYSFhSTXRHQTB3dnhQdWJkZ1RoUUtCWEZhWlBWbGQyMGhSWU5LUDZZWkRScVZENlNHT1ZIejlkLTF3SGM0RDdLMTZIekdaclYtaGRnWGxyVHZ5Mkx3ejZZR0RNQ0JXRENORE1VVmN0U195amxSNTVDYVYzeEhqZE1BcXdtMlZUZkJkTVZ4Y2xBaFVZelktcTA3WU9ZRVl6Njgzb0hXcDNPcVExTFlhN3lBRTRqSXlTelBuYXc?oc=5"
+            "title": "川習4會談台灣美國務院官員：中方引述不準確| 政治",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1rMDZPcW83Q0x5Vlc4NnA0dHFYWV8zWUpPRnNkcjFRQ2c3SmM5azZhYlJSNWYxSk9qYTRpTmpTdDFyWGFpMXBPVDV4MHVRYWphenlJMGdWOUlabnJBQTQ0?oc=5"
         },
         {
-            "title": "賴清德國防大學演講中學員竊笑！當眾叫起訓斥 點名唐華校長「該如何處置」 | 張曜麟 | 新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3bUl1YzZXUkd2SUxhZWtqVUU1UEZEckwwZDd6andkc2lWQ25DYUU5UmhxUjlaQzY4anItMm9QTGE0VUxtOWVLVl81NEhuZw?oc=5"
+            "title": "「馬德」涉共諜案重開羈押庭 橋院今晚裁定收押禁見",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvaEh6SzRQQzRjQVRoX24yTG9oZGRMdmdnRW9QQ0NNT2pFX1NrbnRkUDVZeU5kZEVwa1BJOEI4aEhhT0t2Tk9RcXhOc0R1RlQxb2E1U0dPQXdJalUxT2RPeFVldnZkRW5IblHSAW9BVV95cUxPQzJXZ3pudXlYSVZmbXJGNVJuc1g3QWo2bGg5MVhYNGxJNFBxa19FTGc5OUozX3hFNUVDTENMaTZpSDBZalh5M2E0WURZV21ENDFFU2pUTUFuQTIyNXRtV0puTGhOTVFMaUd1dlBmbVk?oc=5"
         },
         {
-            "title": "教育部 重大改革",
-            "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFaUY2SmhNT1I3YzRfczRzR2VJNXJyVjcxZjJiVXgyaGR1dkhEVXo2RUtKY3AwUjM1SzlEcUwwY2lsYTlVUkphNzhJdHY0VjdReU83NQ?oc=5"
+            "title": "夏珍專欄：「清德宗」的威儀與國防大學壓不住的兩聲笑 | 夏珍 | 評論",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE50TmpuVEFrbXNJX1hsUkZRY3lmcHcyUkFwWFVIOWt4VmloYkRwYlZQSlYzRFpfdy1kWXZjYUJfNTNmREIwemlCMk5zLXFOQQ?oc=5"
         },
         {
-            "title": "22日冬至禁忌習俗大公開！湯圓要吃「這數字」、晚上9時後少外出| 星座命理| 生活",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oY0pkemNMN3VWRy1mTGNVazNTa2ZUQmhwVFV1NHhGZWVHazA5RG9CeGpVa1pGZlJhMDB2UXRmTTZTcTBtS2sxdno1Sk1UVGJq?oc=5"
+            "title": "快訊／陳亭妃延攬陳水扁之子「入小內閣」　陳致中接「這職」願景曝光",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vSDFsVDFrajVTU2NEUUZxUWlacVdLcWZVMDN5RmZtVDl6MXFCWUdNNGtyeERkLWxGX0hxaHJ2dVlob2hlZUJoddIBTEFVX3lxTE90SG5kSnI0Sl9RQ1ExV3hDODJtQm1FVTBZSTA0bnR3aUpISWtCSTJYR1NHZnV5RXBXYjlpeUFUVElWZUgtUEhhN1VBTDE?oc=5"
         },
         {
-            "title": "宣布了！黃國昌：我將提案把民眾黨2028總統提名門票「捐給台灣社會」",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UNEZTMUhJOTZudW5tcDZvOGJieEVIX21NRjZGb2p2cy1KaS0tUHNYZ1l5YkFYVHlORVl5QXNYWUdUX2tHUXhkStIBTEFVX3lxTE9IU2RzbVc2LTlEUGtub2Vna0drUDhzU0FhbnlaY2xiQ0NuTjRQUjZaSXBXQUxCSEVEWnQ3cC1vcEs2aW00bFBkMENKZkk?oc=5"
+            "title": "小商人獨家專訪1／二度成功將素人送入議會 小商人親曝挑參選人標準",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE16a0JmaFlfSXAwZ2xkZnhfaENZOHlPdlJqOVBMd1Izc21PTmViY3NxeF9CWVl5dkIxcE5rTjdxcnlROUZYY3Zma3hzay1meDQtMmRmVG0wS3pZZnc?oc=5"
         },
         {
-            "title": "沈伯洋：民眾黨「有夠無聊」濫權向台北大學索資 如白色恐怖追殺",
-            "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxNZmlzQ0N3c19ocC1YRUR4WXF4Ukw0STQ2NnhVeDdZX3BSSFEtMkVva1RyMjFsUElJYXZzX2dxQTRxb2FJSHZIUEVnczZ4T1dhTXNqR3BlQW1WNFZmZXJib01Wc050N2t3Mldqa3hNTWdlM0hjSkZ1ajRaMHpmQmpqdElxeHJBaEY4NFpqcmlKczhhYkZFT0xPRll5bVpYZ3EwRGVBOXVuUjFpcDAycjk1M1FHaU11R3gyc2RTdV9nS2R0TGZGTXFkemlNa1h1SldaR2RjQjMtam13ZHVzaTVMX01ZS3hqeElfajNIU2R3ci1RdlpuNUpkbnVydHdfalpBdW9wVVpBNmlhNlFEdTJ4U0ZkOS13Skg4bzJRVERMOUJueFYtVDdYQURpY1l6WWF3ZnpOaWN0eXh6eEpEQW9aZ3dSQzU1Ml9xOTR2RHJ1WWNsNUpaTmdCcU50MDBUMndMY3NRaGN5ZlVBOGRCR1ZudkRUUy1adWtzejVyaEFFX2s4UElXSDFmRWNNdnZjdVMwb2x3MkxNOVF0a253YlZfUF91WlFBc2xpR2RaQ2Z1REM?oc=5"
+            "title": "台中普發5萬最新進度，遷戶籍來得及嗎？普發現金懶人包：他獻策何欣純一解方",
+            "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxQSk5PYTdibWh2bG5VX29rMGxXQzFXSEVjcmM2c2sxekNHVW5paVlVOUZYb3VNZU5xSXlNdXoxVS1GQ1kzNmVSVFI1Y2p6MDJZZkRJMGVEQnU2YlN2ZVhHRUNlRzhQakd4akRBblFnSWRncmlJMGVfQ0pWdnpxUG8zYXJoX3pOZlNOOFIyVmw0LWlxVGVoSmtZNGg1WlRVMTh1SlJEVGhqSk4tSnl0NjJwTHpnTVNOOXpUWlJLdlhkUnBjNU5fVkxzcnY5eC0yOUVTdjFtcHA0ZHJBbWx0N1haNkJUSGN1TkExTVVrY01ldlJyckZlZjJwdHo3VkNqWE5ma2Qtdk0yT3ZMWnhNMmpFaVY0eDFpNlhldjlvaXlzTzZfY1lyQ3JzT2sxNm5kSUVCczJHTFRzRGxCWHgwMFhacDhITGJUSkNlTnZzdWx0WXRvcDJRTlZpYjhxVVJPZE42OWNSY3I3c2JHSVVTNWoxTTFKNUg5QmNoVktXd3Exel9Wb0FrYlVjRlhGVHNLVzJlVGgzLXRPSUd1bFFsVUZUM2duTnJDVEZpekVFejdvc2NnR0I4aVNGQTV3XzJUNUhxWmxZcjAzZWFGZ3F4LWc?oc=5"
         },
         {
-            "title": "鄭麗文批網內互打！傅崐萁強勢回擊了",
-            "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOejZJVGhSQzc0TVdZYjZuV050cjQycnBsd3lxTXFJSmRoby0xQXdFTklQcXcyTGVmMmY1QXdzQ3JfakZjbWlfbHZZTktCdmhqWHR1enBpM1ZZcTFEbDdBOVZvckYwQ0NsdzhlZ01nS1JKVzJISHNZa2d1QkZ3V0NVb2ZCLU5EUjB3b1dRVUZBTWNUdG53NWRJdi1GR0Ytckh6Mi1oNW01UUNWVEpFQ1RneVFlU3pFWm05SkhHaE1UVnVYTDNtU2hXaXl4Y21OdzJwS0xrTkFVM05QeVJlRkxtLXUyeEFyZHJuZ2wxaHdCRHdFXy02cjgtaWhXcnAzX1I4ZHJhZU82ODNfS045bkZqNkpjRko?oc=5"
+            "title": "吳克群喊罰再多都願意　梁文傑直言「不是身不由己」：跟加入共青團一樣",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1aZmdGR0QwWHVqYmFwZThQXzI1QnhIbWpnS0JNdlRTYTduaGFLbVEyWHpPQlBUMUJSWkU5LUlaZDdTeXhUVVB3StIBTEFVX3lxTE5WNXF5MW00d25BbVl5QWk4RDlMQjJsVlMxd2lyR0JPY29XN0NjbkV3TEF6b1pOYnZEb1ppY2o4SUVtblpzVnZCQ1VyTks?oc=5"
         },
         {
-            "title": "陸委會將開罰吳克群、明道 梁文傑痛批：跟加入共青團差不多",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44Q3dfYjlTeEVaNExiWnoyOVJqSWhIRFpCbHZXSE9FNTN2dGNMY1MxbFBvTG1rNG9pd3d6X1gzaS1aR3l0MGJCU3F1X0FWRDFraDdyRTRGQlRBenpLMnk5N0hCdnVNS2xOZ2fSAW9BVV95cUxORHZCTE51eXFBNDR5MlVLVUhUUUJWdGZrSlN6dVhUaXdKZU9VN0s2VkpDUnJYUW55OVlNUUZIcnp1enVQTnAwTlBRUXowUUdvVzRXN3JQakczV3BMTnd5RDhhU1FQTFBxN0V5U25RWFk?oc=5"
+            "title": "選後檢討…鄭麗文：吃裡扒外的人 一律黨紀處分",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9EMVRZendXOW1Sc2s1WXota1ZnQU9sQnIxSGZUbHRET0I1YzNaeU1KWnJpbWdQVDB1NE1CZ284X3J3VnhBcjlBTmZ4cXpNamJWaHdN0gFYQVVfeXFMTUZkWmNKZmNKZXZOX09LVHFqXzRxV0ZKSFBMci1fYUJqQS1Wc1l3WnVwRm1EUFZIR3RHd3BfUUVnSTNqTG1aRVFrNnBqOFVYSFhiODBiWDFmNA?oc=5"
         }
     ]
 }
