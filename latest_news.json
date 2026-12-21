@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-21 10:05",
-    "summary": "早安，為您帶來今日上午重點快報\n\n【政治焦點】\n國民黨團不滿殺警案改判無期徒刑，號召23日上街捍衛司法正義。另外，針對台中市長盧秀燕動向與北市府人事布局，政壇掀起熱烈討論，陳炳甫也將為陳永德發言惹怒黃國昌一事親自致歉。\n\n【社會民生】\n社會與氣象方面，國內發生槍手狙殺焚車命案，手法引發關注；台北馬拉松因交管出包遭民眾熱議，北市警局已懲處帶班主管。同時，移工議題在網路上引發是否製造對立的論戰。\n\n【氣象觀測】\n天氣方面，新北等5縣市應防範10度低溫，週二雖短暫回暖，但週五又有冷氣團來襲。合歡山則迎來雪霰狂飄，不到兩小時積雪已達3公分，吸引民眾關注。\n\n【國際財經】\n國際焦點關注美國總統當選人川普指稱台灣晶片為中國製造，專家分析這其實是川普的一場表演，主要目的引人揣測。",
+    "updated_at": "2026-12-21 16:55",
+    "summary": "午安，為您帶來今日午間重點快報\n\n【社會民生】\n強烈大陸冷氣團即將在周五報到，氣象署預告周六晚間到周日清晨，北部低溫恐下探10度，請民眾務必做好保暖。此外，台南發生震驚社會的細漢達達遭5槍狙殺案，作案手法雷同兩大槍擊命案，警方正深入追查。\n\n【政治焦點】\n政壇人事震盪不斷，國民黨有兩位資深議員宣布退黨，基隆市長謝國樑表示遺憾並坦言與正副議長選舉有關。同時，政壇傳出張麗善可能接任新北副市長，而蔣萬安與張善政的小內閣人事布局，也被解讀為展現問鼎2028總統大位的企圖心。至於台南殺警案二審引發廢死爭議，學者也鄭重警告政客不應操弄此議題。\n\n【國際情勢】\n美國總統當選人川普再度談及台灣晶片並稱其為中國製造，學者吳嘉隆酸這根本是在表演，並揭露其背後的政治盤算。\n\n【軍事動態】\n我國空軍迎來新戰力，F-16V第三批共6架戰機已全數抵台，其中包含首架雙座機並掛上國旗，吸引大批軍事迷驚嘆搶拍。",
     "news": [
         {
-            "title": "殺警案改判無期徒刑 國民黨團號召23日上街：捍衛司法正義",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1LdTNrUk1xc2NaTVl1MDYwZlpab3ZYQ21lYi14V01ZeGtOdE5OWkM3alpJSmdJREZHakdtVHRyeVpPY09sSWpfQ2pyNUhoVHRn0gFWQVVfeXFMUExPTTJHeEo0YVdKWV96T0EwRWtqekVhNG1oczBTNGh3bGZZZF9UblQ0TDgzcUE0NmFhbUdBdE9pMWF5NFl0b0wzQlFmWEFEcm1ERWdYcVE?oc=5"
+            "title": "強烈大陸冷氣團周五報到！氣象署：周六晚周日晨北部探10度",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Yd1MzUzRVQTI1TDBCWEZmengtU1BaaHdjZHkzdFBwcWd3SldfVVhjTVpUOGlHNGpkZzExSldKdi1CLTZBdHQ5YzNmWmxmemlx0gFWQVVfeXFMUEtzTEN1bTVjMG82QUVYSTNXb2lhYjlaRk9TWVpBVmFodFNtV2JEaXN6ZjZpX1IyRkdBWjFjWi1ydWQ5NmZmSVhGNlRzaGxZNWZvYUpNUFE?oc=5"
         },
         {
-            "title": "一圖看懂一週天氣》新北等5縣市防10度低溫 週二回暖、週五冷氣團再襲",
-            "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxPczlROFdzYll0bGE3bVNyNlZfVUxTRVhwQS1mQjRHTTRUUmtUQXpTS0U3N3BjYXlCeGFMd2JTcXFfNVhDVTJPZmNGWFp3T0FES25KU3NZRkRhTGdES0dnb3VZMll1M1NpcTJ4SGl5WGdXbWE5Q24yVm5wNWhzREpnU0xTMkU0dU5KTWxQX2ZrNEpNZEhnNHdPcnJIc2dxVWNBekg2cWJEa0kzT3JtQ2F1MlRuV1MyMDBVbVZmWXFlNGF4dmdGR2lfWkIwWl84Vzhyb01fODBJRjJ0ckpKNUY5M1ZiNHlXQnM4V19aSk90TjgydU5CZldYWVhqVW80Z2czSjNYQjV2NkN0T1Z0WnF2bDM1Q3ZrRnF4U3d3R3Q5U0hLWkNIalJPTkE3MldoTTRPNTRqdXpYNzFldnRZTlVZSGJibTBOVXlLRTFKaDRtdHZ2Tzl0OWswaE9yYTVSeURoSFBZLTdkSHhDVjRTWWcwaXVtUFBQa25GZ2RkSjFSSHFnLU5ENHNmd2JaTFl5aS11LXY4NQ?oc=5"
+            "title": "台南殺警案二審議論　學者：鄭重警告王鴻薇，廢死議題不容政客操弄",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Zc2N4V2RJN01GNTI5QWJ6TGNuams2S1dFR2Z0dThJUmJVUWJNWVdJVG1sTXNCV1pDTXdkVUttVkpDVFc3NHZuTNIBTEFVX3lxTE45SmxzdTRUWWlIcW5LQ0lJWHZ4eVJDVnd2TFRPOUpCYzh0MWx6QXJCUGJsQUE0YTdldmhpSTZMUWpvWHNOa1dhRVBnaEU?oc=5"
         },
         {
-            "title": "狙殺「細漢達達」槍手槍槍致命又焚車 手法和「兩大槍擊命案」雷同",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CbDJqaFN5elY2WUU3bldiX256UVBFS3FxaFNWLTdmampRYmFpdllleVdxS09vRkVOelZLd05tM0pBY1ByUFJPSTNZN1RLT2hy0gFWQVVfeXFMUF9tRTd6NHVwc0J5Y05oTGdVQVVHNlI0ckJHb2lTeDNsVHdtbGEzYUFXRnVPNjJ3dnoza195SVNubWFTWERENXUyakh1ZHRGcDBfUnctVFE?oc=5"
+            "title": "川普稱台灣晶片「中國製造」! 吳嘉隆酸根本在「表演」 揭背後盤算",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVE9vM3g5ems3OFhHVm93dU1aRERtTW1NRU5vcWszekhKZ2p6djZrd3N6Z0lDS0NjTG9wZ3JhY2NfYnU5S3pFRldwck1Pc2REbjFoT2kzSy0zaGZ6aHVz0gFkQVVfeXFMUHZNNWg4RVFmUEMwTkh0WUM0U1ZsWXFXQVRwTFhpUU5HdWVJN2tscnNKRlJxVzZ0UGdjRUUyM1NuMHN2cTZMVmRXNENkTmZnZHZPc0JiTTBlQmdfT05zam8zMENhLQ?oc=5"
         },
         {
-            "title": "批盧秀燕軟趴趴選什麼總統？沈富雄：最好不要選",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0zeWR3bDQwb0I2TFM5YktGYV9MVkM3Nlc5V2xmcVBFUTUxaUVpUXp3VjR6UE50cHc5aUp6RFNYTFhNZkJ4V01aLWdtZjZmTS1TazZNOTVqTjlxSldjZkhQclBLdjI4UUYxSmfSAW9BVV95cUxPVGlQWDVfaG9lbl9lWnpKM1hrb2thcDlZRWFJaXlpVHltb3ZVYllHREF5SlVCaklHVXlhQXlCeDZlSnZRbEVXTHVDNkgzSlIyc19fcWEwbHhiaElKOFZpSVpTX0FBd2dJc0pxY3ZfWE0?oc=5"
+            "title": "「細漢達達」遭5槍狙殺！手法雷同2大槍擊命案",
+            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YVmcybm5BUkVDOHZGTmlxa1JHUHpIQWxMTy1tNTRIVHQtRHo0NTlCOTR0UmRwb0dUR0VuckZ1d3N6X0ZzT0xHQ1VlM2xwZkhsZEFXd01n?oc=5"
         },
         {
-            "title": "昔日助理周榆修出任李四川副手！ 蘇巧慧回應了",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NWGFMZktZbWhoQ1Fua1d2WTUwY0s4cXV6NUJtSlFMdFVyRW9OVHZqVmw5MVk1RkNULVRUMFBlWUVkYUlja2lUemtEYjBUUHRMSVl4UEkzdDlNS2M?oc=5"
+            "title": "F-16V第三批6架全抵台！首架雙座機放國旗 軍事迷驚嘆搶拍",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jZnZBOTlFbm9KQW1GRkxHbXZ2T0tFcnFPOXU4a3RYbk56amVQN2NVbEVmSzM1cEkyN1FHbGNacGpJTWM5T3oteVhSZm0zbld2NlHSAVdBVV95cUxOTHlGeHhvTlNOczdLZF9vTXo5aVRENXo3Mjd6U2cxazBVMThuak5QYU5FYzktdjhpV0RuaVFyQkNJTGJqd1F6LU1RRF9YLXVBVzBIb2k0cFU?oc=5"
         },
         {
-            "title": "影／超美！合歡山雪霰狂飄 不到2小時積雪3公分",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TX1ZSY1BZT19EZW5RQUVuZ2ZIVG1SbzJDcXZ3MHhYa0lCcFlMMG1qZm5HcTlqVWFLMVZLTHZyRjZpZktzb2RkWEhHZzVnT1Nl0gFWQVVfeXFMTjdNcERISFduTmIwaFBTeXJrZlBBZC1Gc3lBRlRJOVhabGQ3WGZqUWo0a2xacmhQMUs4bnQzN1VqSzhIX00tX056bGdZalRkQi1nZVkwSHc?oc=5"
+            "title": "謝典霖「戒護就職」參選議長夢碎 抗告又遭台中高分院駁回",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZ3FzRllsNlBCbW4zUENvZ0hmOXVmY051ekRvWEZ2WjU0S3oyWW5TckdkMWM0ZWhKUHJETUJ6cnRNeTJCRDcxRkxDMHRXLUdPTmJYdC10Z00xcm5SbUsyeGU0aWR4TWU1blHSAW9BVV95cUxNaXF5OWhqNzJaTW9XQ0E0dlZXTUxsMW91THdpVTBYNGNtUEs2RWQwclRpSDZfV3ZBRVgyV2IzUE1pVjVKODlycVRoZmY5S2JtVUI5Q3N4ckl3b0FBcGNBSGEtdUFwLS1MQTVCamhtelU?oc=5"
         },
         {
-            "title": "台灣移工議題吵翻！網批刻意製造對立 質疑「為引進中國移工鋪路？」",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NGVQTUluTVhicEZIMTBNbmpKcjQ1My1vd0pWVFBXM082a1FrekhqNm9iZmRLVGdnYmFpU3BSQ180UmtRQVpzMkRHWU5uSzM4OWVqR2dJZzVPSFVSZFJz0gFkQVVfeXFMTTVuOHNvYVBqMTZ6SXJEeHVmUXRReWtRcm00b1RMelFCaGd2T18zTl8zY2trbTRIYl9GNkZrSGZrdlFnS1Rnd2tNUGNHLWNoS005aFAwcFRNY0YxQ1R4c0lsZnRSZA?oc=5"
+            "title": "張麗善傳將任新北副市長？李宇翔爆早有風聲：去年電梯廣告就看到| 九合一選後焦點| 要聞",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wVGhQRjZtVXNUVmJRWjRPZFNDQndkcVlZNnFTLTBfc2k5MFRpTm41YW1EOC1rdHdKZHdVeEtxVkJPR2FoMGJwZ3ExRi0yNWNXdm80?oc=5"
         },
         {
-            "title": "川普稱台灣晶片「中國製造」 ！專家爆真相：其實是在表演 目的曝光",
-            "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxObFh0bzhwUWVZVzdJMnBBekxkbjljR0dvc3EwakFaWkRLR2hfdDlIUUpSUGxWOHVzWnp3QW5XTEp4NXBGazZLaEN3UTNNd2Y2QTB0aGN3eVBYVy1HeGVLTXd2YXdYMzQ5VnpES1dTZEFRTFhHZnRTdUp2VEloY1h2QUtOdmNjbHVxcVZYQ1BQTzQtdlpTYXk0eUV5MDFrSHN2SWZzT3p4NEhfc3F5Qkw1S3pFRXNsMENUWk9mZkVnMkdIVHFyNGlXRWVLYkc4Wl83cG0teE5uM3R5TTRzLTU3QnZoYzJmWnU5LXRvblRhZ1FUcFdDMnlLQ0NUWC1CZGxrRWtJbEViRWRPckczR29DZUtXMElRMnR0NVBFNk9hd3pFSUEzaVlyTlh5YUdONnNDQkNTUVVUYmp5UXZmek1DMjRJWFdvSTlkMmtWRmFla2pWY3EySkNubmt4TmlwLUtybFpIODVXZjZkNE02UUlBYlc0LXdTcFhBS1ZQWFVpVS1tNFl6cGR2TDVKalZEbVU1?oc=5"
+            "title": "國民黨2資深議員退黨 謝國樑遺憾：與正副議長選舉有關",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YMkpvaWRLbEhDSk9FdC1wMk9zZ0YzTmtNaUItM0FoNDFCdS1EbjM0SlYwNXlKZG5UN1ZKV2tvTlVGUmdQWmh5TU5iQ0lNSVhhaTQtS3liQzlSeXpYZmkta09Wdl9vQXJhbFHSAW9BVV95cUxQTS1meFB6RDdiSnlCWGhEMi13eHByTm83NTJsaGJETHREb2YzZXoyTmRVeXY4T1dwalAxRVhiUEZrSFNHbVN3UU1aVmFEc2dSeER4YzVuQ1JBVVg0dWhuUXBmTFhqWFN1eGdHdTZmbUU?oc=5"
         },
         {
-            "title": "台北馬拉松交管出包引熱議！ 北市警局懲處帶班主管",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UaHVwbzBMVS1vY0FnVXR0SF9LVmNnUnhMTVQ5aFMwMzBMNDV6NlUxOTVtbzl6ODNDc0ZtR3ZzWU56Rmt1dGRVRjZDb0VPbnlHNDVGWXVwa013Z1JGMVpRVjZIREVtVXgxSmF1Rkp3?oc=5"
+            "title": "蔣萬安小內閣布局透露訊號！作家：展現問鼎總統大位企圖心| 九合一選後焦點| 要聞",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RRm9VaU9FakM5R21YQl9BS2JPNU1rRGMxTFRWSEdRMGRNZTNNdDNpejBVZEtST1MxX0ZIVC1yR241NUh6d3hWTnF6ZU16UmlTellz?oc=5"
         },
         {
-            "title": "陳永德發言惹怒黃國昌 陳炳甫拜會前稱將再致歉：盼誤會化開",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XU1htQ1paTUtvZWZHLUxrLXltaTljb0J6U2xVbTNVVzk4ODFpckxPU3VzZF84T1ItS0poN2QwcUItekxISzN5WHFiMHVYcm5OajkwV1BUZjlwdkU?oc=5"
+            "title": "張善政小內閣換將 人事新布局牽動2028",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JM3lpX0xxejVWR29yRVBoRmQ4cGc4ejVuUW5RcHZudXZQcHozcXZBdV9PTE03a0R2VmhFQlA5dks0TnlwVlFzcXpZRzRSVkdNUkRj0gFYQVVfeXFMTnZ1b0w4QjgxOEVVb2N4d3BodjFnNVJhaVRmdE1uRTdhUTk1SU9sVElSMVBKT0pHOGxwT0w3M3lqcmdSNmdRUF9kZXpZX1ktaVo3UWhVcm5oSA?oc=5"
         }
     ]
 }
