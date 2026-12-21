@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-21 16:55",
-    "summary": "午安，為您帶來今日午間重點快報\n\n【社會民生】\n強烈大陸冷氣團即將在周五報到，氣象署預告周六晚間到周日清晨，北部低溫恐下探10度，請民眾務必做好保暖。此外，台南發生震驚社會的細漢達達遭5槍狙殺案，作案手法雷同兩大槍擊命案，警方正深入追查。\n\n【政治焦點】\n政壇人事震盪不斷，國民黨有兩位資深議員宣布退黨，基隆市長謝國樑表示遺憾並坦言與正副議長選舉有關。同時，政壇傳出張麗善可能接任新北副市長，而蔣萬安與張善政的小內閣人事布局，也被解讀為展現問鼎2028總統大位的企圖心。至於台南殺警案二審引發廢死爭議，學者也鄭重警告政客不應操弄此議題。\n\n【國際情勢】\n美國總統當選人川普再度談及台灣晶片並稱其為中國製造，學者吳嘉隆酸這根本是在表演，並揭露其背後的政治盤算。\n\n【軍事動態】\n我國空軍迎來新戰力，F-16V第三批共6架戰機已全數抵台，其中包含首架雙座機並掛上國旗，吸引大批軍事迷驚嘆搶拍。",
+    "updated_at": "2026-12-22 04:14",
+    "summary": "晚安，為您帶來今日晚間重點快報\n\n【社會民生】\n外島及全台受大陸冷氣團襲擊，氣象署發布十縣市低溫特報，低溫恐下探十度，請民眾務必做好保暖。此外，台南殺警案凶手林信吾逃死，高檢署決定提起三審上訴，總統府強調司法應回應社會期待。\n\n【政治焦點】\n立法院預算審查傳出新進展，藍白陣營僅放行普發一萬預算，民進黨質疑國家發展預算遭漠視。而在地方政壇方面，台東縣長饒慶鈴任期屆滿，傳出可能接任桃園副市長，備受政壇關注。\n\n【生活休閒】\n冬至習俗禁忌多，專家提醒民眾注意湯圓吃法與祭拜眉角。同時，國內軍事迷迎來好消息，F-16V第三批共六架戰機已全數抵台，首架雙座機更掛上國旗亮相，吸引大批軍事迷前往搶拍。",
     "news": [
         {
-            "title": "強烈大陸冷氣團周五報到！氣象署：周六晚周日晨北部探10度",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Yd1MzUzRVQTI1TDBCWEZmengtU1BaaHdjZHkzdFBwcWd3SldfVVhjTVpUOGlHNGpkZzExSldKdi1CLTZBdHQ5YzNmWmxmemlx0gFWQVVfeXFMUEtzTEN1bTVjMG82QUVYSTNXb2lhYjlaRk9TWVpBVmFodFNtV2JEaXN6ZjZpX1IyRkdBWjFjWi1ydWQ5NmZmSVhGNlRzaGxZNWZvYUpNUFE?oc=5"
+            "title": "林信吾殺2警逃死！台南高檢提三審上訴 總統府：司法應回應社會期待",
+            "link": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNYml3VWZxYXNCVXZDMFZ3R0dKanJsd2tRNmpVdFEzUjM4aHIxUnd0cTdHNG95U21ac0h0Qi1CTHdGZUJlbnhKV2RWRDBhS19aVFQtQ09DSHhCRmpQdWk1Nm41djJaeDBGdElBRmZuNHRmZndlaDg0UUZxSE9rcUZPS293SWNtdVlLOE01ZDhQVm9VNHptcHJ5UGVSWlVuRGxpU3E5TU1qSUZyaXlYVXJ5TFBNdFNNLXl4LU55UUZYY0ctbW0zS3BKTmFFYW5nMHk1NGVJVUN0UENxMTlRenl6T2FJZE02RTh4OGhRQ2xWa1lzV09sOVZ1UHNFclJ2am1qY0pleDg2NE9MQno2NjItWEcwN0dDOXNRNGp0eVhQZU5mQjF1WWlTU3NVWmlfNXJyWDUwa2VnZHJ4NXVxc1lUcVdqZktyNXYxc1Q0R21wUnl3b0ZjczdmMnprUWVqZG5ISmlQMkJpby13bl9QV2ZvZVYxNVNmRm5JQkpDQ2xUeEhyZm1fdDBlTFAxd0tZN05HNFMyTXlFYVNhVmdoU1JoMkctN0t1SGZO?oc=5"
         },
         {
-            "title": "台南殺警案二審議論　學者：鄭重警告王鴻薇，廢死議題不容政客操弄",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Zc2N4V2RJN01GNTI5QWJ6TGNuams2S1dFR2Z0dThJUmJVUWJNWVdJVG1sTXNCV1pDTXdkVUttVkpDVFc3NHZuTNIBTEFVX3lxTE45SmxzdTRUWWlIcW5LQ0lJWHZ4eVJDVnd2TFRPOUpCYzh0MWx6QXJCUGJsQUE0YTdldmhpSTZMUWpvWHNOa1dhRVBnaEU?oc=5"
+            "title": "大陸冷氣團襲台！10縣市低溫特報　低溫下探10度",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6MTA0UnRhR2VRalFSbjEtM2h6VHpaVHBwRTZqbGNsSUloVG1BbGpMVzNLUHNubF9sZi03M0lIdHByQlhST20zd9IBTEFVX3lxTE1QZkRBQWNGVkRSV04yNGhKeEUtVnk0X2wtNzUwZlg5cTZiYXRJYlVJOUdhc3dWMzNDUXV1c2Z5Z0lScDhyNG9mRV9hYlI?oc=5"
         },
         {
-            "title": "川普稱台灣晶片「中國製造」! 吳嘉隆酸根本在「表演」 揭背後盤算",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FVE9vM3g5ems3OFhHVm93dU1aRERtTW1NRU5vcWszekhKZ2p6djZrd3N6Z0lDS0NjTG9wZ3JhY2NfYnU5S3pFRldwck1Pc2REbjFoT2kzSy0zaGZ6aHVz0gFkQVVfeXFMUHZNNWg4RVFmUEMwTkh0WUM0U1ZsWXFXQVRwTFhpUU5HdWVJN2tscnNKRlJxVzZ0UGdjRUUyM1NuMHN2cTZMVmRXNENkTmZnZHZPc0JiTTBlQmdfT05zam8zMENhLQ?oc=5"
+            "title": "藍白只放行「普發一萬」！民進黨：其他攸關國家發展的預算都不重要嗎？",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE50SVRlUVFQOHZ0cmZhMVR1SThuY0hmWFFoMS1WVHZYOWpZaVRnSElHY2tiU0o2TVZDdWx0MDc5cklHSGhRU0ZfU9IBTEFVX3lxTFBDeV9yNE9TX1dqTzVpRVh2Z2JHT0VqVnN5dndQWmRVbG5SNTZVeW5BSlBxT3o1dW1rZnNPQzViZ3paN3FOcnFISVdaVGU?oc=5"
         },
         {
-            "title": "「細漢達達」遭5槍狙殺！手法雷同2大槍擊命案",
-            "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YVmcybm5BUkVDOHZGTmlxa1JHUHpIQWxMTy1tNTRIVHQtRHo0NTlCOTR0UmRwb0dUR0VuckZ1d3N6X0ZzT0xHQ1VlM2xwZkhsZEFXd01n?oc=5"
+            "title": "【專家之眼】看護休假那天 誰來接班？",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBkRlV5cGFqSzRaRWkzT2FtekVMQllhNFlBQmtoTklNcFJqQ3lhRWdMVFIxNWtqbVhFMENQMTBPUzZHWnBiWDdBSEd1QXpLM2JMZ2I4?oc=5"
+        },
+        {
+            "title": "2026年冬至12/22登場！拜拜可以提前嗎？湯圓要怎麼吃，6 大禁忌習俗一次看懂",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0wN3FFSkRnUmFKODBWblZrSy13STR3eFlfS0JfYlVRUV9WOE81WGVJUXBVMGNZNUJOWGpTMkpINS1Ba2R6cTZnalhoUDRwNWp4?oc=5"
         },
         {
             "title": "F-16V第三批6架全抵台！首架雙座機放國旗 軍事迷驚嘆搶拍",
             "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jZnZBOTlFbm9KQW1GRkxHbXZ2T0tFcnFPOXU4a3RYbk56amVQN2NVbEVmSzM1cEkyN1FHbGNacGpJTWM5T3oteVhSZm0zbld2NlHSAVdBVV95cUxOTHlGeHhvTlNOczdLZF9vTXo5aVRENXo3Mjd6U2cxazBVMThuak5QYU5FYzktdjhpV0RuaVFyQkNJTGJqd1F6LU1RRF9YLXVBVzBIb2k0cFU?oc=5"
         },
         {
-            "title": "謝典霖「戒護就職」參選議長夢碎 抗告又遭台中高分院駁回",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBZZ3FzRllsNlBCbW4zUENvZ0hmOXVmY051ekRvWEZ2WjU0S3oyWW5TckdkMWM0ZWhKUHJETUJ6cnRNeTJCRDcxRkxDMHRXLUdPTmJYdC10Z00xcm5SbUsyeGU0aWR4TWU1blHSAW9BVV95cUxNaXF5OWhqNzJaTW9XQ0E0dlZXTUxsMW91THdpVTBYNGNtUEs2RWQwclRpSDZfV3ZBRVgyV2IzUE1pVjVKODlycVRoZmY5S2JtVUI5Q3N4ckl3b0FBcGNBSGEtdUFwLS1MQTVCamhtelU?oc=5"
+            "title": "爆料賈永婕遛狗沒清狗大便！物業揚言提告 離職秘書疑刪帳了",
+            "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxObVVhZGlwRVp3M0Z0cUhYT0FGc19rVHpWaktULW5Fd0pWTm9JN2VVX2tMdERDMjdZaEptSzJJWlhVY2ZLSnhEMEJiU0ZkNFQ2STlKZFd4MnNZeE1ET2NSeEp4Wnk5MDBqT0RyaFhGbW5Xa1hnUFhNM0xERVdONWpEeHNNOURGUjhBYW9XV0QtQURkLThMNzc5NmF5VjNsYnM0Z0QyVzZKTWVzV0w3ZzZTbkc4MkFSVVhGeUpHYkZLeEdOM01wdEVlNWpMWEtKYVBYR01HYnJXOEt2cnpDZ2F2YVFOUWxra2czODUyUkQ3SDh0RzFhTTdpUGxsY3dWWTRMNGdabTZpTWNPcXZIbG9zaElQeGUtaVFvUFNIamcxUXBDd1c4VVotOXNpb2ZSUzFZcnB2OVRQSjJ6anJqbWVUNlV4YVM5Sldudk0taHEtNlZDM0N2QlljT2k4Rm8yYXVUWmhrSUx3TnlUYVBVUnNsTmZHazFLamN2VDUwVkNFQ2ZvUVlGcTBVdHl4RGYzUQ?oc=5"
         },
         {
-            "title": "張麗善傳將任新北副市長？李宇翔爆早有風聲：去年電梯廣告就看到| 九合一選後焦點| 要聞",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9wVGhQRjZtVXNUVmJRWjRPZFNDQndkcVlZNnFTLTBfc2k5MFRpTm41YW1EOC1rdHdKZHdVeEtxVkJPR2FoMGJwZ3ExRi0yNWNXdm80?oc=5"
+            "title": "饒慶鈴任期屆滿傳接桃園副市長？本人低調未回應、政壇看好| 九合一選後焦點| 要聞",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0anl0S19qN24xaHFjUE5BemJHeTVpaVlFTmFTZ2JSMUt5dXF4dEJ1VHV5T1hVeUYwNURCQWN5b3Jobm9rMjN3NTJsdFlpUVFvSlI0?oc=5"
         },
         {
-            "title": "國民黨2資深議員退黨 謝國樑遺憾：與正副議長選舉有關",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YMkpvaWRLbEhDSk9FdC1wMk9zZ0YzTmtNaUItM0FoNDFCdS1EbjM0SlYwNXlKZG5UN1ZKV2tvTlVGUmdQWmh5TU5iQ0lNSVhhaTQtS3liQzlSeXpYZmkta09Wdl9vQXJhbFHSAW9BVV95cUxQTS1meFB6RDdiSnlCWGhEMi13eHByTm83NTJsaGJETHREb2YzZXoyTmRVeXY4T1dwalAxRVhiUEZrSFNHbVN3UU1aVmFEc2dSeER4YzVuQ1JBVVg0dWhuUXBmTFhqWFN1eGdHdTZmbUU?oc=5"
+            "title": "強調立委補選人選由黨中央決定 陳亭妃：妹妹陳怡珍要遊學",
+            "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxNekFRUGFXRU44RWR4LXp3YUVWWXBUbVNGcy0xdnRtakdKVE0tdnJWUUNPZDRpZmdGT2tZcVpmRHhqMFdyU2NBbi1HXzJvaVo1Nkt1WHA3U3ZCajdkUDVLa19ZalMwZXdvMlU3b1BzSEJKTENXVWU1M3E0NzZ6OUhodG53RC0tdnVSbFlqVGdBamFObU5VWi1uMkNFRmVxQnpPZkQwRVd2LUdKbU9UNUctNTZzVVVsaXRDSzZzQlp3NmEtNW5qb0dOUzZqM1ZsSDBmbmozNEhPS0RTT2l2UmFkNzEzYXRDZTBRMGs0MzEwcGNsWTBPaWZqMF9IUGYtaVhZYWRUYzNFTXphMzN4eVJGWnppS0daZkZfbm5ST2NFcTVNcVdpU09tM3hMc282cTZYVGNRaHVVNlVZY3NRS1gtRVlrRFFPMzVKZlI3X3hPVlpUekZaeVdyVGdZWWpPM0JjeTI3ODBIRTQ2dmFwTUtTa0lMZ29jZzNZQ055UzQ1M3VGZw?oc=5"
         },
         {
-            "title": "蔣萬安小內閣布局透露訊號！作家：展現問鼎總統大位企圖心| 九合一選後焦點| 要聞",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RRm9VaU9FakM5R21YQl9BS2JPNU1rRGMxTFRWSEdRMGRNZTNNdDNpejBVZEtST1MxX0ZIVC1yR241NUh6d3hWTnF6ZU16UmlTellz?oc=5"
-        },
-        {
-            "title": "張善政小內閣換將 人事新布局牽動2028",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JM3lpX0xxejVWR29yRVBoRmQ4cGc4ejVuUW5RcHZudXZQcHozcXZBdV9PTE03a0R2VmhFQlA5dks0TnlwVlFzcXpZRzRSVkdNUkRj0gFYQVVfeXFMTnZ1b0w4QjgxOEVVb2N4d3BodjFnNVJhaVRmdE1uRTdhUTk1SU9sVElSMVBKT0pHOGxwT0w3M3lqcmdSNmdRUF9kZXpZX1ktaVo3UWhVcm5oSA?oc=5"
+            "title": "獨家》鄭朝方雙副手佈局擬「穩內、借將」 副縣長陳見賢可望留任",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9aVjNMSDRZRGI0RkF5bTg5bDcyNkYxSXlxTE9nUnY1WS1jZVVLbFVvV0s3cW5kQmxMalBzdWNPS09iMTJoMWIwWVkzclZMcm5rMFdxd2QxdDdtcjM4a0ZZdXZDUHRBU2hjUHfSAW9BVV95cUxOZkVzMXIxdnlhZlFESkdxUTFONURjN0dYTExTcDZHUnVkaWp3UjdMU1MzdjRIbUcwMUdNV2lYak83Q1Y5dXA5NzZVM29HQjhFYVdwVTA5UWtXdTl1cUFNSGVtbHVlZ2gtejVacE44UTA?oc=5"
         }
     ]
 }
