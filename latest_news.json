@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-27 23:21",
-    "summary": "晚安，為您帶來今日晚間重點快報\n\n【氣象與民生】\n明晨低溫下探十度，元旦另波冷氣團接力，跨年煙火與元旦曙光恐受影響。另外，有日本作家驚呼台灣正在克日，感嘆日本陷入慢老窮困境。同時，七王爺靈籤紅到中國，讓當地網友直呼準到不敢再測。\n\n【政治動態】\n白營正副議長選舉全倒，兩縣市出現藍綠配，黃國昌翻臉嗆國民黨這怎麼回事。傳出侯友宜再戰二零二八總統，李四川鬆口表示對方做任何決定都支持。此外，徐永明宣布加入民眾黨，引發網友熱議。羅智強昔日喊跨年不用封路四天，說法遭到外界批評雙標。\n\n【國際與兩岸】\n川普若出手打古巴，中國恐吞慘烈代價。而金門衛生局長張陽揚僅具中國醫師執照，陸委會已明確表示學歷不予採認。",
+    "updated_at": "2026-12-28 10:51",
+    "summary": "早安，為您帶來今日上午重點快報。\n\n【政治焦點】\n檢調人員今天上午前往立法院，針對立委鄭正鈐辦公室進行搜索；而在台中立委補選布局方面，除了何明杰外，名單也加入了知名律師引發討論。另外，針對2028大選提名議題，盧秀燕呼籲宜早不宜遲，李四川則直言國民黨若不團結，再早也沒用。剛表態棄醫從政的柯美蘭，短短五天後就收到監察院查政治獻金公文，不禁感嘆贊成廢除。\n\n【社會民生】\n台鐵發生出軌事故，初查發現沿線疑似有異物拖行，且當時按鈕求救無回應，運安會已介入追查。針對麥當勞員工遭顧客潑飲料一事，業者表示將於今晚至警局報案提告。此外，新北第一高峰塔曼山降雪，銀白美景讓山友直呼值回票價。\n\n【國際情勢】\n美國前總統川普透過簡訊直言台灣就是中國，並警告晶片管制恐引爆第三次世界大戰。\n\n【氣象動態】\n明天天氣部分，大陸冷氣團即將減弱，週一白天北部將回暖至20度，跨年夜整體天氣維持穩定。",
     "news": [
         {
-            "title": "明晨低溫下探10度！元旦另波冷氣團接力 跨年煙火、元旦曙光恐影響",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5TSHFLNUlMYzZmZGNKMkNDd0JoYWlyV1R6MWUtUmZ2bFgtNGNFX3lUMDl6eGE5V01TQnJQa1hnRHRkQUZDeHlTUUN5Z2ctalpk?oc=5"
+            "title": "檢調人員赴立法院 搜索鄭正鈐辦公室",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBqdF9DbzlGSFRBb2M0cVZJR0dQOFg3VGlWWFIwSzhDOVdGTkZBRjhoOEZEOXN3X19SSldSUHo0bE5CMUlrblhNb2hJTXRUejFh0gFWQVVfeXFMT1VLMlpTdXQtWGU0bUpLZkY0RTloQlp1eW1ua3FIS1Y3d2oyUWZRc2k0TlRzQ1JaY1VtdFlmcDNvcWd5SjNYVFhKM0pkVXQwSnhwdTA2WUE?oc=5"
         },
         {
-            "title": "習近平急了？川普若打古巴 1文看懂中國恐吞慘烈代價",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OT3dGTmNiaTVzeERzMEI0RW1UUmpQUG54WDUwVUxmVW1oMGk2cnRHRFk0Y0lCc2NHUXI2N3JObGFVaHNSMk5qS0VOZEgzblZWTWc2QU9zcFV0VE5CUlhR0gFkQVVfeXFMTjFfWW1Wc1ZkNU1menlMdEo5TzBwZnl5SXotcmltUVZYUTdjSUd4SjVGTzNyenlON0FSSzM0RUhDTE00WmZCcjlmMkdlYmlQeEE1Mkc2RldsRDllZjhyNDFsdXVHZA?oc=5"
+            "title": "要提告了！麥當勞員工遭客潑飲料 預計今晚至警局報案",
+            "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxNeWdIcHE2bk9xTHNzYktHdmJUamtIS05TWGY2SVUyckZOQUhCdG9pWFFLcTdLNFIxZko5UnBmX2V4NTBGc3E5QjZ0YUlHUzIzdEprLVk2VTJLMF9CeGJXRGxEMmwxVzdPYVUxc0VjUlJaTjVKSmVSR1J1b2lDcThOLUxXRUhDYkplSTFKbzBONFJ4X2twa2ZRZUlxOTNvcmNSLWc5dWZ5b1F1R0JaUFh2clh2VmFJUXF3VWlWOHh6SmRLbjZuelVHejhSMEhfZFB1dHNoMFdYOERNaUgwNXRsWU9xcWROUDJqeEdqdHcwc2lpZDAtZGFYUE45amdjNlE1SmI1eEdRRFNwTW9LbFNUaHlWM2FhQTN2T0lHNzc3VDJoZXpweGRPcEFZcUYwVUV0THlWRmcxSlBPVDF1aUtielF5RUc3SXpJV05JUFhoLU9xamZXNTBoS05jcTNqRzd5Vlc4cEtBNS1fZw?oc=5"
         },
         {
-            "title": "傳侯友宜再戰2028總統？李四川鬆口表態了：他做任何的決定，我都支持他",
-            "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxQOTNZLTJyU0NVVVRwc1RvbkJvc1Z1b0pSN1JKamxCVzltVUJseDY3b2JzQUM1aHVaUHBZcExnVU4wYUQ5Y0ZTZGJnNU1HQkVjcGxCVzc1OWtPOHFFUlhrU0JTNVhwelZBcnFsZTdKRXpWSzVXaXlLZE5Kalkxc18yd19FLXUzVnBpSDJzN0FnX21jN2RNRUdWLUxkUEpMTVU3ck5nQ2Q5LXdrTFo3TmNwR3paWjMyQk4tM2ZwYzN0VHlaWV9PZENZeFRKWDljNFY5R0pudDZ0bk5IR3dyYlVFUDdITHFnU05ZU2piNEZxUVF0RlVkRmdEd0hBMmQ4MnJuaEZJVWFUeERoOW10TFg1a2pjYm91cTM3UUY3cDh3eWtRaGxDUDIwTlVTNFNMVG4zQUEwWlpuUHhqeG5EUktENlhYdG9EZ1ZfZmFvSkNJVnk2QzhtcGk1bHFnZ2dwOS1GZHk5UDJTajdkYVF6Q0VwTlVWMDlSU3RnMk1fS0FNcnFSNm44eVlkX1p5T1NiUDJxN3FKR21xUmRJLW1BTkpUel9IM0h6ZmdWODNueA?oc=5"
+            "title": "明天天氣／大陸冷氣團減弱！週一白天北部回暖20度 跨年夜天氣穩 | 天氣預報 | 生活",
+            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1TRlB5REE5X05KYi1DVnZnSGY2N0U0REhtQmttaVFsdVR6WVlLXzdESFhWa191ZDdDOVFWeG80SmtYOTJOdGxYY0NlQ0c?oc=5"
         },
         {
-            "title": "白營正副議長全倒！2縣市「藍綠配」　黃國昌翻臉嗆國民黨：這怎麼回事",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aV0Vza0RPWW1ST1NqdklCTkh6el9mQXJQUGpMMFItWHFYdDI5WHYzamNtalI0R09Xd0VMdFdIUXFhSjRma2EydtIBTEFVX3lxTE5jZFpCem5xMVJOVXRRTnZFZV82Y0F0WjVyX3VJdHYwTWdwd2l0OVd4U1hWZXhYVVFKbEhBX1p6eC1CLUlySEEwck5GZzU?oc=5"
+            "title": "台鐵出軌初查曝！沿線疑有異物拖行　「按鈕求救無回應」運安會也將追查",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTcHduYzFfXzk3Q2o1ZzhqaDhXZm5zREVRdlJyR2pHd1NzaXNZbkVFUTAzVHJSakxuSFBEVXlUcVBqNmdSeEt2btIBTEFVX3lxTE00aE90dC0zdXRZOGljRURVeTVkdVNUem1sM1RJSFY1cEZaYmp2QUlWWFdtVVVaSnpTZXlfVElrWHVmM3dEN3ptSnJ2M3o?oc=5"
         },
         {
-            "title": "七王爺靈籤紅到中國！「準到不敢再測」怕爆：所有東西都靈驗",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0QzRONDNBdjgwYXM0RjRPU0JiQ3ZfZUp5bTVnSE1XekE0NlNOcTkxZzJzZ1YySUxXSVRWTFowcmNTVUZBa3RBUU94UUljODZtQW5XeHR0QlEtTHBaWGfSAUtBVV95cUxNN1JPMFpTTkZsVXlDVjBiallPNXNqTWdxLW5QRGpsRGRLak1NQW5oRVVKWnZZSVdCVkhCOFNtR2dFSHpJaVRQMWtKSmM?oc=5"
+            "title": "台中立委補選出現黑馬?除了何明杰外名單加上知名律師",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBPc3BiMDV4bFM4NmpRNFFKYkVFYkNBMzByQUV2U3lkWlcyUVV6YURwREpXNW5OUUZodl95TmJEd3pnUDcxRzExUGJXMFFJb2NwaXMzZ2swN19qRXR1b2hLb1REa2MwU1Z6bUHSAW9BVV95cUxOeW9CMGlIRmp6UmNKeXlWekdSblVhVkpXamxLTmt5TktJMlJodEc3MlVxa0JIUk5YSlA4VGU2RW5EUXFUU0lXNThTaFN6blJRUEN4clpjRmJZNEIwbm1xdFdwRWQ1RGNNMDdFZnVUd00?oc=5"
         },
         {
-            "title": "窮人才去日本玩？日作家驚呼台灣正在「克日」　嘆日本：慢老窮",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96ZWhpdTZ3OVhBVjVXbUJiSXBhZThpVmFjMkxST0xtR01xZi05cGJXdGR1bkt6OUFyZnNqcWJHQUVnZFhVRlA5U0NKU01CVVlobXhLdno5X0Q3M1dsSWfSAUtBVV95cUxPTmVsTVp6Qzg5VndidGV5TTIxMTZSSGFJS1FOZFdhcFVDN2RGYWtfT3JwVkZodG85TlNEY1FIVHVaeHhWdU1SdE8wWHc?oc=5"
+            "title": "川普簡訊直言「台灣就是中國」 警告晶片管制恐引爆第三次世界大戰",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TQUlSUU1lZ3R0ejRiajRES2N6UEVtdVdYZW1uQ1VyVldKdXlGR3lETVphQU5XX2liRDdiWDNxd3FMMTluTEZxTjZhSHJfaFRzZjNqMGxWSnI3d9IBX0FVX3lxTE1Ra0MzeWptZXJibm4wZFUtNlZvUktaN1F4SXpMM2lzT3djX2Vwam42ZWtHRDgzQTk0cjVZanZiLW50aU1ybWZLV2l4VmtXY0FuTHU4dzZSRUdnSlktQ0VV?oc=5"
         },
         {
-            "title": "昔喊跨年舞台不用封路4天！羅智強說法挨轟雙標",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VWXRkT2hibzl4Zi1GdXZqQXJvel80aTZhQmRsMXZNTVVhUnpKNEViN0RhTnNxaUhGb01ZZHlYbU1Td2o0MjJYadIBTEFVX3lxTE15S1VXVmEyZHBUMjhjQ01wdjhHSEIzZEs1MTAyOVFGZVRrZXdPdEdZeFNsZFNGS2JIYWxoT2ZQZXlrd21xVUhOQ2JXb1M?oc=5"
+            "title": "盧秀燕籲2028提名宜早不宜遲 李四川：國民黨不團結，再早也沒有用",
+            "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxNZE05VVc1Qk92TkEtZnhndHgzUDljM0EwWWZ1cy1fWjVDekhPNlYzNDR2aVVtaE5CY1FsM3hMbktkeGQtUnp2dUlSdzRXT0Z5UGl0alg1bkplQ0V4dVhQbTByWUF0YnpwZDFibE44RGlRaEpJdFljcUl6dXh2ZXBaNlZqVENESkhJTWZNTmo1YWhmY3RUVlpob2xZNWtSSkw0TmdXR1FBd0FSQUlWckFTdnp6R0JMTk01VmxxVEJyakJhdkFTWEhyaG56aG55Ry1lb2pzSkRVLUpBeUlsZjBENWNLQzFFVlJSaGw2SFc3V0pIclowOTJsQUloR01XV2lpcjRFREJIcGpuUDhzUWp3Mk0zM1ZxOFVTY3I4UFIybHFsQ0djWlZ2NkxnNG9ac2k1a1NncDFkeUoyTkhLMnhJZGVFS2pQbWQySkNDNlh6N1lDS2VXUDY4S3M5aGFOWno0TTN3dW8wV1daMFp0RmsyZmY1eFNVWmtHdkxKVjBZZFZzdXp2Vy0tenlGaTR1TnZpTGEwbA?oc=5"
         },
         {
-            "title": "金門衛生局長張陽揚僅具中國醫師執照陸委會：學歷不採認| 兩岸",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWWlEwN0JtbnUyaFVPU28wZUloYXF3MkpZT1UzandfRFZ1YVFoaVh2OGpEWmRTR1J6bEw4NFdmNmljeUtVUlFIX0NDaXEwZDZ2TXNlVENNRjJGczVjdXc?oc=5"
+            "title": "才說棄醫從政！5天後…收監察院公文「查政治獻金」柯美蘭嘆：贊成廢除",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1lVk1JWThIOVZka0hSOFdoeVdWTWt0STFSdENlSFFmdnE2MGtPRV9iTWsySnhrRk1xeFN6ek94cEZFTHNFNjBnZNIBTEFVX3lxTE1RN3dsWVpISGxDQkJQaWJ2bFYxYVhwY2p2V1JpeFlvRExxYUsxOXMtTkZaYzBDOXhLeHRNT3g3SFN1Mk8wTlgxQzBZdTY?oc=5"
         },
         {
-            "title": "新北正副議長風波 陳世軒自清：「藍白不再合作」發言被斷章取義",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5neXBuVDhnUXU3eHNkSEkxWVI0Nnl0QzFXc1BWU2w1Y3pIN0pmN21IMU1WOHRQZVFJXzBpT1d6dVhGdXA4SEhvdVhqTnJPOC1ULW1Z0gFYQVVfeXFMTV9kZWMtT2syUmdXekYtaDdQaEU5M0V2eXgyYkN5M21SUkt1Z1c5ckxmdDVWSGJaUEh3NjViZ1doTmt0ZVE3d09pX1A5aFduUHpDZW1ZNmhWMw?oc=5"
+            "title": "陳亭妃入市府自爆「半夜1習慣」 要求同仁別理她！網教戰1招",
+            "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWENPUG1PbVBIMzlyOW8wZDZQcTEzS0RCR0xNa0VKSFFJakV3Q0h5cFZsa1JpcHJQb19ER3lwR2I5NC1iS25KUmNUWF90WmhKbFFSWmxfMnNvX3pWWGVueUtFaDN0WWN4Ym1UemRwZUxTRWZDN0JwV09tT2lJQnhYRGFwOA?oc=5"
         },
         {
-            "title": "7年前為黃國昌1事嗆柯文哲「去呷賽」！徐永明宣布加入民眾黨 網酸爆",
-            "link": "https://news.google.com/rss/articles/CBMingNBVV95cUxQNGg2UzQ4T0x2ckRqcDRkYlFROXZkd2RCNjhXRnRqVmZPQXEyY19sY1FpcEF2RXAtbXFOclZQbUpKci13eE9HZGtEY1JZc0JmdFlNdW5GZGpwSHA0UlVuUFdQWlhNb09KS2xWMkpSVzYwZWFtcmpMMkl4QW14UFpXOVVvOW5uOW9UbGhVMjlCVUJqYXJXUzN4VS1kQWZuaU1YWmR4dnBqeXM2c0JDN3lmVm16SjNxYXFMbGN0anBOSElsSmt1NnZIV29hQmNkNHl6TXlBZ3BLU0Q1LXZrSU5wLWZpdU5rN0hQMVI3Q3dlR0EwWDJBMmZNODdGY3BGUDJCRTZEc0NFWG1lYmp3Uk1lWGo4U2V5Q0VrZk1DdnRmN2wxRGVtdzFSQVhvdjNKaG9MbUx0OHhtX0kyZ1FmZGgtdVNkNGRqVFB2czF2dEtEVG5rRXV3TFhNSjhDNFozVzI0NDFnMDhaNlFZSTl2RUZ3ODFsTWo4SDR5ZFRTckFrcUtqSDlQQWdYckplRzN4NFd6SXE2R2xsbG5XMkNKMXc?oc=5"
+            "title": "影》新北第一高峰下雪了！塔曼山銀白如仙境 山友嗨：值回票價",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzUEtWbVpLOHFuTWdFdHc5aVVvcU51Q25NUERPNVdEZ1FWeWllQmtsTDBmSnpCeWlFenZRRmFEU25wLU1FbWJDNE8xNDF3RFNobzZ6RHdEV2FqcHhkSDlyMmFPa0dYU0xKLXdfNDBR?oc=5"
         }
     ]
 }
