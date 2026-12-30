@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-30 11:31",
-    "summary": "早安，為您帶來今日上午重點快報。\n\n【社會民生】\n空軍證實兩架駐美F-16訓練時碰撞受損，美方正調查肇因；桃園機場發生航班行李大延遲，旅客苦等近三小時，桃機已公開致歉。另外，衛福部公布最新癌症時鐘，比往年快轉1秒，肺癌再度蟬聯榜首，攝護腺癌發生率則首次超越肝癌。\n\n【氣象交通】\n跨年連假天氣轉變，氣象局指出冷氣團南侵完美包覆連假三天，北台灣氣溫將一路下降，提醒民眾注意保暖。\n\n【政治焦點】\n政壇布局備受關注，民進黨美女主播劉方慈傳出將出線選台中立委，引發黨內資深黨員憂心。針對川普稱台灣是中國一部分的言論，沈富雄感嘆賴清德面子裡子雙輸；而商總建議普發現金改發消費券，許舒博透露行政院長卓榮泰認為可行。\n\n【國際情勢】\n美國近期對古巴的戰略動作頻頻，引發外界關注其對中國在拉丁美洲戰略部署的深遠影響。",
+    "updated_at": "2026-12-31 00:06",
+    "summary": "晚安，為您帶來今日晚間重點快報\n\n【政治焦點】\n雲林立委補選戰況激烈，國民黨推出年輕刺客對決民進黨蘇治芬，同時吳音寧也火速辭官接棒陳素月投入補選；嘉義正妹網紅則表態願代表民眾黨參選。此外，政壇關注立委麥克風未關事件引發的質疑，以及台鐵出軌事故後交通部長陳世凱露面回應。\n\n【國際情勢】\n美中台關係持續受到關注，川普日前發言引發議論，CNN深入分析北京真實動態；同時專家也針對台海安全局勢提出相關建言與警訊。\n\n【社會民生】\n明天全台天氣多雲到晴，不過跨年夜起冷空氣南下，元旦起將有連續兩波冷氣團影響，低溫恐下探12度，請民眾注意保暖。台中市則宣布相關補助加碼至6成，減輕民眾負擔。",
     "news": [
         {
-            "title": "空軍證實：兩架駐美F-16碰撞機體受損 肇因美方調查中",
-            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03LXFReFQ2VC1xcklHRm93RnVTeGtjQ25qRmR0T19aMWx4ejVXU2dHaXo3V2xxWDZad1FrbjhDMWtFcjBvYnNCM3V1bXpJd0NhR0HSAVdBVV95cUxOLUFBZHFvMXFBTkhwVFJLRG1Zbmhqa3RsY0YzSzZ6aE9BZGpjVjgyOGNzcVBaZ2cwaVAzMjhjd2p6RGEtaTgzZnhjeV9EdXlGWnZRQzB6bzA?oc=5"
+            "title": "雲林山線立委補選 國民黨31歲美女刺客對決蘇治芬",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ja2FzbGRKLV90ZmV5UnFEenpnalBoXzZnUjhQMWlQemtjbWJQQ1pjQkI2Wl9UeEctcF9pbGdLMWNsVFQyVFAwNlhsa2EzY1o2UmNJ0gFYQVVfeXFMUG9DWE9TQ3dLYmg1c0lvUm5xSC1FeDEyX3Rkc1lJR05XTzFQZWRxLVRDd0hRRVpfbDRZZnVtWl9zc09tSncwUnJaa2dOX2tkNDFpMzZkczFuTA?oc=5"
         },
         {
-            "title": "跨年倒數水氣也到了！氣溫圖北台灣一路降 冷氣團南侵「完美包覆連假三天」",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1veUJrSDRjb19Td282MjZCaTBScHc4SWwyVnh4YjZjYlZBVUhuS1BvYnI5djYtbWtZSk5rbWxrWkJTemowajF4Z0RTaWRna1NJ?oc=5"
+            "title": "明天天氣多雲到晴 跨年夜冷空氣南下 元旦起連2波冷氣團低溫下探12℃",
+            "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOQzdEd1lNa1ZWVDg5dmxrNElLMzk2Tm9vQzI0d0E5SWh2b3dvclVWbWxMdERQalpzVXQ0SGRPcDM0WkpIaFNRQXpGV2RGOWQyX1VvWFFNc18wVzAtR2E5dGFfMUo5ZVpEMVEtelFLaG9WMXZaRktNVHNPWFg2Tk1NSW4xYTkxeEJQcTk1bUt0OGFfYUxPUVJjRHZILTBHaHZmcF9jdjZFcmcwRGZaeThVQ2hRQWMxbU54OHFxODVOQXJ6X2xmYi1DY29VZVNFQmNnNWREOHZSX2h6eFpXZkV4dFVJWmVzNlNCdFUxVWN1elFQcGMtVUdZZnZla0I5SUptZDgwZ2JRS0tiYXJCTmo5VnF3ekx4ODI1X0k2RWFraWRBVVp1S2FDdUlWbzA1bW9tejh6akxjZjJQZTBqazdOb0Y0Vmt1aDQyMmNFWTg0cjA4MUE2ZmtUenpwdjkxdGJQU2FMQ2JDOXROQXRrZ0lVWFBTc2g2aElQYlJKdWRvR00xUEpKaEdZY2txWS1nNDZsUlNSMjJxcmpuZ0lxcXBFMlY5UmVUalJjX2FPX2phWVMwMjNCMEE?oc=5"
         },
         {
-            "title": "113年癌症時鐘撥快1秒肺癌蟬聯榜首、攝護腺癌發生率超越肝癌| 生活",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHZWFyOXhfR3c3TFdQV2hMSjZZZElUeUFXaHhWTURUZ29nTm1rbzFTV0hqbExwTWhnWTZHblRhbEdkczlzX0tpbERYUXlzN2xhWTdta0JKaGFrZ1FSd3NJ?oc=5"
+            "title": "川普剛喊「台灣就是中國」隔天轟古巴！CNN曝北京真實想法",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92MVNOd3Zsam1fUmRnSzRjcVFIcjZEeks1OXJ6YmtLTWtsODh2UHdkMGpLQThOVjduVTBUUERlWTFCMkZtR3UybE5lRGFhUWlVbFgtenZ3N1pCUTBCUXZV0gFkQVVfeXFMTmZJeS1YNmdNUFMwQWhQY3N6dlZZUmJENnYzdnR5RXYzQ1dPTE9BMWtoYkdURkc1Y3NJTHZRUHhYaXo2emJJOXBOSlkzNGlsbFhEWVluRDRvRF8wSlVIYm9hUGp5Mg?oc=5"
         },
         {
-            "title": "航班行李大延遲 旅客塞爆苦等近3小時 桃機致歉曝原因",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1zcFpJeHhpbVZLZTNRT0YtMU1KcVEtOTRiMnVXbU52TDJ0VEc5SFF5RXhMSVl6ZlU0Q3FGZmRrVDBINDMtdkp5Y0VNQWN2Q1RD0gFWQVVfeXFMTVpFMHU3RGVORGRjX3piNlV5RjBNVFF6SERfY3RCc3NWQVJpN0pzZVFGOHhvZ09HUFNibXVtOHRtc0h3T29NVjNCcmxLdHFxYjNjSG96cnc?oc=5"
+            "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官 接棒陳素月立委補選",
+            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZcVhaYUxpa0t5Snk4WUVnOGJ2Y3JlZmpFVk1FN0M5eVJ5Zk9mNzE2TDBEMXp1S0NtTzU1N0dQUW1rV3lJczdIVkotZjZIWk1lSUZobmhCbFpPS05DM3c?oc=5"
         },
         {
-            "title": "美國轟炸古巴如何影響中國在拉美戰略部署？",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1qbFJwajYwVkhmY0tYTnRWM2tvcUREVEtJRko2cTdCSnFXanFxUWQ0M1FWN3hTaURXc1BiZldGTUIta2xQcDJGel9GZk9seGgtR3ZGYnh3clNGaU5IdElJcTdUN0VSd1HSAWxBVV95cUxPdnVkUHZGYWM1MkVQSS1vNnlsNHhhUzBVM1FVbG9pLVZvTzhZbmJPbVJrV0N1aFhrRmpqdk82aXl2SUtjWmFCQWFvS3RfUF9UTXJSc0UzdV8zRThNQVlYM3RJcVd2S2MxRmU1UjE?oc=5"
+            "title": "林宜瑾忘了關麥指在總統府談官司徐巧芯質疑「賴醫師是誰？」 | 政治 | 要聞",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KUnI4SFRuY292ZzZuOFZxaDVEQVlwRGl1Vm9sSFN4SXR1VldZa3BoNkt6RkwyaVJKdDhIWU1vanJJaEhzbFJoekNVVXRGNHZT?oc=5"
         },
         {
-            "title": "美女主播劉方慈出線選台中立委　綠33年資深黨員曝隱憂：心臟真大顆",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE52NHZYMEk1VnBrUHQyVDlJVExLV1lCbDVvX1VzaWlhdFlDYkZiZ3U2T0E3SWdhOWlZYVEwWXFOSHM5aHJOSzhWaNIBTEFVX3lxTFBLTm9aM3A4ZnZJMGYzd1ZHYjZlVkJGeDZnNm5kQ3NfUkF3RlQ2Y3hkdnRmTHhULVJobGFuSzFJa3hsUU9WS0VWZnRTSUQ?oc=5"
+            "title": "「2027中共攻台」警訊只剩2天！名醫喊賴清德快做一事：對台灣最穩健 | 蔣季容 | 新聞",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mME1ZcWo0dlNJVmk5SXpmNmxJVzljdjlYR1I4a3lLbnBBYW5RZzBQbm5DdTNzQnlrc3hSTTNQTEUyenZIZ3J2Mk5ZUGRYUQ?oc=5"
         },
         {
-            "title": "川普稱台灣是中國一部分！沈富雄嘆：賴清德面子、裡子大輸",
-            "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxON2VGV2dzUTJDRmxZVTB6N1B3RU8tY0ZaSlJyN1l0X1NEN1hCaGYxZzFGeTFIVXlUeE1hOXExemVwb3Ezclc3T0xUdUh2OHBNSHFmN21hb1puMy15aWdoaUlNcjZrN3NWRnR3YVd3YzFHUk5lQXg5ejZBekVYektqcjQ2bHNBOGtLOGQtOHRIX3lxNElBTk9HaWZtMXlBbWFGdS1ENG91YS16OG96ZllQMWNTQ3JqcVJEbExPbTllbzlaR1BOaHM5UlJjeXBiemwxRTlHSFFtSHA3akxLZ0VwcWlicnZjVlFhckZYQWJUdmh4MG9Ed3JGMlF0dDZpajRtTW9SMjJNOGc1M2ZfVE5VOHBvUHFoVmQtcDlzcnpkWXBmSE1YRUNfTjV4cURUYWg2X2NWZHZHblBCdEVOTklLcS1Ccmw3LVRYXzdTSGtIb2JrZW5QZ2N3MWlkNTRoT1JOQk15dWpnTHZvT3Zv?oc=5"
+            "title": "普發5萬再等等！ 何欣純宣布台中「1補助」加碼至6成",
+            "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPdnB0a3JRY0JJLUFxUGJNOTYzTjF5UUhOamdBQzZESXVqdW85VDQzWXVHenIxdm1RY3lNOEpnWnlyVlBVVi1WZ1ItQUNHWS1mWE84aExoZE4tc01SOTlTTWpfVDVncDZ3bHN6Q2cxRy16aDF4YTNDYUhzZmlTRDFzeW1fbnJjT1BlVUtGdFd6b052V3c4dXRYMWRaWHlqYVluREc5djdKa3JNRGVFYmxKVEEtNlFWbGJRNnR5aUQ5WlAwMl9oaG1MXzVURDVLVVlwSVNpSlI1em82M0stNmdhQlJIMUZaaTNDeUVDS3Nrc3RaYkRyeEFvbHNCNm5rMVBzMmVhajNRTGtZbXJNN2pRRUgyNGhTRDd4amxOZVlpMDVDNTFQYWF1QllJOWxINjNxUTFiTHhKWVJ1UUJRaWpEd2Uxb2JCdzg?oc=5"
         },
         {
-            "title": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1GMGw2RGROY1pESkR3WkJRVEhaSURiZTFjRnQ1Zk9lc3lGeEdQUlJHajhLUlVqTDNycG12cVFZcXFJTHVaV3FIWktsdC1VN0RvT0dVX1loUVVBanBTdDNKTF9venc3aHBVS0HSAW9BVV95cUxOMXdRTmVYZkt2VHY4ZElFOV8tWG1UZldKalhGVlFmSVZodjdPVnRvZmZBVEt2dGJxMDI3N3hwSEpVRkx3VGRVcVAzN0RHRXA2U1BmYWpvQWZSbUwzcDhCdHB0MXoxdUNrRmVrSWJyQk0?oc=5"
+            "title": "不信沈伯洋二度推薦！《區判》出版社總編自爆遭「奪命連環Call」",
+            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RN3V3OUI3UTZnWVROWmkwWFZ5VlJTM2NvSk5XVDg2aTJGX1VlU3NrLUkyWE14Si1IWjhIb2VEN1FaTkRGYUZ3bm5LMjl0TWVNZTdLWnp6d2s4TU9kMUZKMnVYbmLSAWpBVV95cUxNVDhxT19LWnYxc1A5OWRJYWM0NTU2bmx2Zk1qUnQwS3RsVzZ1MjA0TWRCYkl3VUVmNmdXXzd1dXBNdXotMkZWTGVaV0FfcnZXY0ZVU3FYZkZFZU05eWlQa0M4eFNkaWU1WFBR?oc=5"
         },
         {
-            "title": "藍營太陽太扭捏？陳鳳馨揭「欠缺魄力」關鍵：沒號召力誰要跟",
-            "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxNdWFTWTFScUxjSDdrc2FsM2M2cnlqYy1nd1VEZHQxM0d0OXZMeHowazNXRTFHMm85d1pTYTdQSUJlSkMzUFVlcUNyeE5ENWhLYnBDb0xKR3dXaFRBaEFLQXNSSlQxdnlpdmRjMFVOT195XzF4T2RiYUs5TEF2ZG5KaV80TEFrQTdlZ0R0SjlZUjVGWWRsNkFoY2xNcG53Vk1OQXZoZk9SVzI0ZTlVc1J2d2FpVnE4SVdqRnd1M3pIcnNPeXQtNm82OVhJaFhBYlZrcjdlRVRPeUpNczlxWUthelgtTGFUYjRkWl85ZjdWaVBrOUh0bVNDT2RLamQ1ZC1jZTR6a2g0VHNaX3I2TTI0XzFSOFduUXpvWnVPUUFzQmEyT1Blc05xT3Q4dWZOM0JzU0UzYnkzeHAyOVIxZkhlMzNYTzN0RGtjRDBCXzdXcjNFaGhaVTRPRTN4UVpWTTM5RjZKYTBSYlczSktzeTl4aVdodXF1WU1D?oc=5"
+            "title": "才披無黨籍落選！嘉義正妹網紅「願代表民眾黨」戰補選　小商人4字回應",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3VmFGM1ZxTE5Mamk3b2p6NWlyQ2toenB2bEtCWFpqdHNZcWlpT2pKMjE1aTBaTUFGUC14NFV1ZjhWaFNBSnFCadIBTEFVX3lxTE1jSmtUYk9JaFd4UTF3LTlNa1hHYndXMi1pSVJzcDh4b1NDYVJXRHc3RFBBb1YxdmFMeEtOaWxnVEZNbjNoVllsV21OTEE?oc=5"
         },
         {
-            "title": "商總提普發現金改發消費券 許舒博：卓榮泰認為可行 | 產業動態 | 財經",
-            "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBaU0FfSzZUOHBOOWV3XzZyRUdfX1ZyaktIMmVMdHYteDhPRElSZWljNHpybGg2TkpHc0hVMi1ETTR4azlQbE1Fd0M1OEY?oc=5"
+            "title": "台鐵出軌 挨批神隱 陳世凱露臉稱啟動調查",
+            "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWFVmM01rR3hQUVFPVmRlVHRGMVQxZXRrSG44UGJ6dFBwT0Z0MVQ0RmR5SjNrOFdYRk9RTmRxNXl3WVN4bTZhY2VzaUpPY25JcmRxMThjXzdLczVJV2Vvd3B4MlE4ZlMwZzRXYjREMWNsNE16RkZnQzg0ZncyMThMb2xfdzN6MkkzdU9uRUZPWHNNclpCc0NNbmM5bkkxa3hURVlFTUZKTjJmWUJvb0ZzZmNXcmN0czNFZUZ5T3l4bDliRzRhNEtYdTloRzduekE1d3ZSWWEtNzFYbElsWmEyN2FmaDZPWEFYQ0dCT1llSUVlLWt6ZzdIcHJrSEpaZVFmaHh6RVVySG9ZbFhOQXFhUFBJcEhYcXZERm9mYTNmakRTVFl2dF9sVEU2MHM1dw?oc=5"
         }
     ]
 }
