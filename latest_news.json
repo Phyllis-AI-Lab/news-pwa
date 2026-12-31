@@ -1,46 +1,46 @@
 {
-    "updated_at": "2026-12-31 00:06",
-    "summary": "晚安，為您帶來今日晚間重點快報\n\n【政治焦點】\n雲林立委補選戰況激烈，國民黨推出年輕刺客對決民進黨蘇治芬，同時吳音寧也火速辭官接棒陳素月投入補選；嘉義正妹網紅則表態願代表民眾黨參選。此外，政壇關注立委麥克風未關事件引發的質疑，以及台鐵出軌事故後交通部長陳世凱露面回應。\n\n【國際情勢】\n美中台關係持續受到關注，川普日前發言引發議論，CNN深入分析北京真實動態；同時專家也針對台海安全局勢提出相關建言與警訊。\n\n【社會民生】\n明天全台天氣多雲到晴，不過跨年夜起冷空氣南下，元旦起將有連續兩波冷氣團影響，低溫恐下探12度，請民眾注意保暖。台中市則宣布相關補助加碼至6成，減輕民眾負擔。",
+    "updated_at": "2026-12-31 11:42",
+    "summary": "早安，為您帶來今日上午重點快報。\n\n【生活氣象】\n厚外套再度登場，元旦起將有兩波冷氣團接力南下，氣象專家賈新興指出第二波威力更強；另外，桃機傳出地勤人力超載導致行李大塞車，引爆旅客民怨。\n\n【政治焦點】\n宜蘭縣長林姿妙捲入信大水泥弊案確定羈押，兩名兒子與楊吉雄的交保裁定也遭撤銷；立委林宜瑾忘關麥克風談及官司與補選遭質疑喬司法，段宜康已出面還原事情始末；民眾黨蔡壁如正式宣布參選2028，台中是否再度藍白合備受關注。此外，民進黨台中立委補選人選底定，劉方慈出戰引發政壇議論。\n\n【國際情勢】\n美國總統當選人川普最新簽署豪豬法案，加速對台軍售流程，但他也曾稱台灣太遠而無能為力，分析師直言若中國奪台，美國在AI領域的努力將全數泡湯；同時，外界也關注美國突襲委內瑞拉的經驗為何難以複製到古巴。\n\n【影藝動態】\n知名主持人蔡康永罕見公開合體前總統蔡英文，小英幽默脫口康熙經典名言，吸引十萬網友按讚笑翻全場。",
     "news": [
         {
-            "title": "雲林山線立委補選 國民黨31歲美女刺客對決蘇治芬",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Ja2FzbGRKLV90ZmV5UnFEenpnalBoXzZnUjhQMWlQemtjbWJQQ1pjQkI2Wl9UeEctcF9pbGdLMWNsVFQyVFAwNlhsa2EzY1o2UmNJ0gFYQVVfeXFMUG9DWE9TQ3dLYmg1c0lvUm5xSC1FeDEyX3Rkc1lJR05XTzFQZWRxLVRDd0hRRVpfbDRZZnVtWl9zc09tSncwUnJaa2dOX2tkNDFpMzZkczFuTA?oc=5"
+            "title": "厚外套再度登場！元旦起兩波冷氣團接力 賈新興：第二波更強",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE92UjQzYUFQOVJQOV9ZODY3U295cTktYVBXVHZrWlFFczZiYkJFb2FuUHpBWGFiTXlFV2Z3RHlrTEtMTHh5VFBTR0I5aUlYeVJv0gFWQVVfeXFMUDFJSVBtTk9QdGFlUUNvaDVYX3lqekRxOGptTUgzTkQ2dmFQeWxSdVA2dk5ZOGdFSjd5enZ3ZERtUWd6RkZsb25WNnhDVUtxbjdXM0g0QVE?oc=5"
         },
         {
-            "title": "明天天氣多雲到晴 跨年夜冷空氣南下 元旦起連2波冷氣團低溫下探12℃",
-            "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOQzdEd1lNa1ZWVDg5dmxrNElLMzk2Tm9vQzI0d0E5SWh2b3dvclVWbWxMdERQalpzVXQ0SGRPcDM0WkpIaFNRQXpGV2RGOWQyX1VvWFFNc18wVzAtR2E5dGFfMUo5ZVpEMVEtelFLaG9WMXZaRktNVHNPWFg2Tk1NSW4xYTkxeEJQcTk1bUt0OGFfYUxPUVJjRHZILTBHaHZmcF9jdjZFcmcwRGZaeThVQ2hRQWMxbU54OHFxODVOQXJ6X2xmYi1DY29VZVNFQmNnNWREOHZSX2h6eFpXZkV4dFVJWmVzNlNCdFUxVWN1elFQcGMtVUdZZnZla0I5SUptZDgwZ2JRS0tiYXJCTmo5VnF3ekx4ODI1X0k2RWFraWRBVVp1S2FDdUlWbzA1bW9tejh6akxjZjJQZTBqazdOb0Y0Vmt1aDQyMmNFWTg0cjA4MUE2ZmtUenpwdjkxdGJQU2FMQ2JDOXROQXRrZ0lVWFBTc2g2aElQYlJKdWRvR00xUEpKaEdZY2txWS1nNDZsUlNSMjJxcmpuZ0lxcXBFMlY5UmVUalJjX2FPX2phWVMwMjNCMEE?oc=5"
+            "title": "蔡康永罕見公開合體蔡英文！小英1句「康熙經典名言」　10萬人笑翻",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9QZkNDYnVNaG54ajY5Qm5zNEV1NGU3ZFN0RFctZXNwX1Y0Z3NCWGJ4MWJVVUYwcmxxelF3TUVKTmYwbjJsZjhnMNIBTEFVX3lxTE9SRXdlcFd0SGVqdHJjMlFPYkJOR040ZVJBQklBbEplcEhHZTdvWjVZaDQ3ZmI0c19rbDlkUzltdzg5QU1aZlVGbGJGQlk?oc=5"
         },
         {
-            "title": "川普剛喊「台灣就是中國」隔天轟古巴！CNN曝北京真實想法",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE92MVNOd3Zsam1fUmRnSzRjcVFIcjZEeks1OXJ6YmtLTWtsODh2UHdkMGpLQThOVjduVTBUUERlWTFCMkZtR3UybE5lRGFhUWlVbFgtenZ3N1pCUTBCUXZV0gFkQVVfeXFMTmZJeS1YNmdNUFMwQWhQY3N6dlZZUmJENnYzdnR5RXYzQ1dPTE9BMWtoYkdURkc1Y3NJTHZRUHhYaXo2emJJOXBOSlkzNGlsbFhEWVluRDRvRF8wSlVIYm9hUGp5Mg?oc=5"
+            "title": "林姿妙捲入信大水泥弊案確定羈押 2名兒子、楊吉雄交保裁定遭撤銷",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5WWRUdUU1dkxwNHZaTWNxeV9tUE1xcTdEMTM0MG01WXBkTlE0ODl6ZWRrUDZtbUxYc29LYzBmam1KX0Faa3M1UlJYSjZERFdH0gFWQVVfeXFMTlk0MENwc280cEVkbEhTeWh0WWk3ZmRVcU01NnhQZlN5R0FWdGI4WWE5YmxhRTljQ201YjRNWW9uMVZEV0ZSenRYNTFLaDFGUW9Ra1RTQWc?oc=5"
         },
         {
-            "title": "快訊／濁水溪女兒回來了！吳音寧火速辭官 接棒陳素月立委補選",
-            "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZcVhaYUxpa0t5Snk4WUVnOGJ2Y3JlZmpFVk1FN0M5eVJ5Zk9mNzE2TDBEMXp1S0NtTzU1N0dQUW1rV3lJczdIVkotZjZIWk1lSUZobmhCbFpPS05DM3c?oc=5"
+            "title": "川普簽署豪豬法案加速對台軍售流程| 政治",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5iOHJ0YS0yYVloQzVDRDR4WUNwSE96VDByeWVGN3UyTVhhY2lWanRiMmpKQmtvVFFrdm5reUhhNUx2eERKZ2cyeW9BMTUwUWNDQWV5OUJmVEhyMUZHTWd3?oc=5"
         },
         {
-            "title": "林宜瑾忘了關麥指在總統府談官司徐巧芯質疑「賴醫師是誰？」 | 政治 | 要聞",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KUnI4SFRuY292ZzZuOFZxaDVEQVlwRGl1Vm9sSFN4SXR1VldZa3BoNkt6RkwyaVJKdDhIWU1vanJJaEhzbFJoekNVVXRGNHZT?oc=5"
+            "title": "美國突襲委內瑞拉經驗為何難以沿用到古巴？",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4tT0o2WEF3c2xVQXVRZkUwSjdyZXdIMl9aRWwxVzIxMldFYmVOSzdOQmUwWld6eUNCT1BoMjZ2UHZ4U0JiRUNEVDlyaDc2bjVfY2Z4MzVrOUVoSy1Wc0ktM2dDSFQ3Z0k?oc=5"
         },
         {
-            "title": "「2027中共攻台」警訊只剩2天！名醫喊賴清德快做一事：對台灣最穩健 | 蔣季容 | 新聞",
-            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1mME1ZcWo0dlNJVmk5SXpmNmxJVzljdjlYR1I4a3lLbnBBYW5RZzBQbm5DdTNzQnlrc3hSTTNQTEUyenZIZ3J2Mk5ZUGRYUQ?oc=5"
+            "title": "川普稱台灣太遠「無能為力」 分析師：中國奪台 美AI努力全泡湯",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53Sk42TmRKQk1xZGk0Wm5IR0RXSnY4QVlzSG9Id2RUVWZLYVYwd2hTZ0JZVzJfOC1sUFEtNWQtSHRFdzRWdUJyOUtDbWM1d2lSN0xJcnFhTnFBb1lSZXk00gFkQVVfeXFMT0VtYkVCTXhHRGJXVEJUSGlFMF9nVXhrT2p2S3R2VXBISUh4MEZuWGlyR2l2cGdTRWJ0Z01ReEtXWWtyekJiQkpXaUxMb3pseERSUEpuUkhiLTRPWmJhaGp5LU1aNw?oc=5"
         },
         {
-            "title": "普發5萬再等等！ 何欣純宣布台中「1補助」加碼至6成",
-            "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPdnB0a3JRY0JJLUFxUGJNOTYzTjF5UUhOamdBQzZESXVqdW85VDQzWXVHenIxdm1RY3lNOEpnWnlyVlBVVi1WZ1ItQUNHWS1mWE84aExoZE4tc01SOTlTTWpfVDVncDZ3bHN6Q2cxRy16aDF4YTNDYUhzZmlTRDFzeW1fbnJjT1BlVUtGdFd6b052V3c4dXRYMWRaWHlqYVluREc5djdKa3JNRGVFYmxKVEEtNlFWbGJRNnR5aUQ5WlAwMl9oaG1MXzVURDVLVVlwSVNpSlI1em82M0stNmdhQlJIMUZaaTNDeUVDS3Nrc3RaYkRyeEFvbHNCNm5rMVBzMmVhajNRTGtZbXJNN2pRRUgyNGhTRDd4amxOZVlpMDVDNTFQYWF1QllJOWxINjNxUTFiTHhKWVJ1UUJRaWpEd2Uxb2JCdzg?oc=5"
+            "title": "林宜瑾忘關麥聊官司與補選遭質疑「總統喬司法」 段宜康還原始末",
+            "link": "https://news.google.com/rss/articles/CBMimgNBVV95cUxQcHZicW1nWHFSRGI3SlFkdjJUUTZIUGlocGs0WFpvaTdHNmhMcjZiVVV3eEN3bWdSd1YzYnZTN1M3MXhRVmpLUFZGeVFzMHZLc0c2aExwaE1GM01ZeUZaWlcxUEQwdDZiTlZkQi1xTzZZQm5KUGI0bVpHdGxoS2hIRjVBaTh5MmhnTTlzT3hlbTUzbFFEY0RlZkh1S2t3NW1pNlNqLXM4SXNfNTlyVTk0cEVvMFVpaVo4VWtldDJoODJTVUpjZXJOU25SVU9zZHp1V2dLaUV4d2o4VG9ieE14cVAwaW9ETjNvNWFRRHZHTmE2RngwY2pSSW5najNvREJIUFUxRmNfQ0ZGdFZEa2RFNDJPQnMxWERuYlBYcWNNeDJvMWJnTGl6OUs2YlJuWDYyN2o3eVVkUjdKVE1VQ1p4QXp2WnJ4WWRaYVE0dkRwVHhDcm9nTzhBaXctRnBSbGt1ZUlpYVFnR2QxZjNHa1pXVW44TmlGVzgyLVRhWHJmOV8wakhDZkZzNW9ac3BVLXFXVWZOaWVvdmE4UQ?oc=5"
         },
         {
-            "title": "不信沈伯洋二度推薦！《區判》出版社總編自爆遭「奪命連環Call」",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RN3V3OUI3UTZnWVROWmkwWFZ5VlJTM2NvSk5XVDg2aTJGX1VlU3NrLUkyWE14Si1IWjhIb2VEN1FaTkRGYUZ3bm5LMjl0TWVNZTdLWnp6d2s4TU9kMUZKMnVYbmLSAWpBVV95cUxNVDhxT19LWnYxc1A5OWRJYWM0NTU2bmx2Zk1qUnQwS3RsVzZ1MjA0TWRCYkl3VUVmNmdXXzd1dXBNdXotMkZWTGVaV0FfcnZXY0ZVU3FYZkZFZU05eWlQa0M4eFNkaWU1WFBR?oc=5"
+            "title": "劉方慈出戰台中補選！謝欣霓分析1關鍵：沒必要讓何欣純黨內得罪一堆人",
+            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1leHRDcmJIclhnRlBDYmpYdTNEUnhxY3h3TEUwa1JlOEFwLWZvY2xoX3NwRGQwYXF1RTZheDlnRnNBbHJiT1JvdNIBTEFVX3lxTE5FZDhCX1J5cWg0QlROSUNETjNwdzJOaWp5ZlROMXRMSkRxRTJfcmJPd1RUZE96bEhkUHVlZG8tVTJJV2trMmRvd3hiM3A?oc=5"
         },
         {
-            "title": "才披無黨籍落選！嘉義正妹網紅「願代表民眾黨」戰補選　小商人4字回應",
-            "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3VmFGM1ZxTE5Mamk3b2p6NWlyQ2toenB2bEtCWFpqdHNZcWlpT2pKMjE1aTBaTUFGUC14NFV1ZjhWaFNBSnFCadIBTEFVX3lxTE1jSmtUYk9JaFd4UTF3LTlNa1hHYndXMi1pSVJzcDh4b1NDYVJXRHc3RFBBb1YxdmFMeEtOaWxnVEZNbjNoVllsV21OTEE?oc=5"
+            "title": "蔡壁如宣布「我要參選2028」 台中是否再度藍白合受矚目",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NUm80UEx1aUlzNm1nRlFVV21yQzN1YV9mWndWMXJfQ2tUZlZ5bmg4cEdmN29yd0owWFY0TVJUQVdwQmlmVlptNGFSNEhHRTljS2000gFYQVVfeXFMT1g3THcydVU0YTZLM0V0cXo2a2pLWDZLSl9yNUFjbkZNMS1SXzNWZHJqQ2U5MGp1aE5Tc3Nkc1B0TnlyaGFENUlKNTNZRUdHOXdTNVVoVEs2WA?oc=5"
         },
         {
-            "title": "台鐵出軌 挨批神隱 陳世凱露臉稱啟動調查",
-            "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPWFVmM01rR3hQUVFPVmRlVHRGMVQxZXRrSG44UGJ6dFBwT0Z0MVQ0RmR5SjNrOFdYRk9RTmRxNXl3WVN4bTZhY2VzaUpPY25JcmRxMThjXzdLczVJV2Vvd3B4MlE4ZlMwZzRXYjREMWNsNE16RkZnQzg0ZncyMThMb2xfdzN6MkkzdU9uRUZPWHNNclpCc0NNbmM5bkkxa3hURVlFTUZKTjJmWUJvb0ZzZmNXcmN0czNFZUZ5T3l4bDliRzRhNEtYdTloRzduekE1d3ZSWWEtNzFYbElsWmEyN2FmaDZPWEFYQ0dCT1llSUVlLWt6ZzdIcHJrSEpaZVFmaHh6RVVySG9ZbFhOQXFhUFBJcEhYcXZERm9mYTNmakRTVFl2dF9sVEU2MHM1dw?oc=5"
+            "title": "地勤人力超載…桃機行李大塞車 引爆民怨",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVSF9VUDZtQ2h1OFYzZkdnQ3IwMmpSSTREZ0tVblloMWMxWklCcW1DbHlXbUI3d3F4Qkc4MktXM3NKSTdwNFFFSEE0QXJpWHhJ0gFWQVVfeXFMT1hUak9KdGlIdnJKTlZLY0lGUUJ6NkozS2JJaVc3V3EydVA2RmItaUpBVGFPdnY1ZFlncUlfZ3QtQ0VDRzZzYTAxeV9qaUxIS2xiNi10R3c?oc=5"
         }
     ]
 }
